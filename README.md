@@ -2,15 +2,15 @@
 
 **Autor:** Vinicius Andrade  
 **Instituição:** DIO  
-**Data:** [preencher]
+**Data:** [18/12/2026]
 
-# Introdução
+## 1 Introdução
 
 A segurança dos mecanismos de autenticação é um aspecto importante da proteção de sistemas e serviços digitais. Senhas fracas, reutilizadas ou previsíveis podem facilitar tentativas indevidas de acesso, especialmente quando os serviços não adotam controles adequados para limitar e monitorar falhas de autenticação.
 
 Este trabalho apresenta o planejamento de um laboratório destinado ao estudo de auditoria de autenticação com o Kali Linux e a ferramenta Medusa. São considerados ambientes de treinamento intencionalmente vulneráveis, como o Metasploitable 2 e o Damn Vulnerable Web Application (DVWA), para abordar conceitos relacionados a tentativas de força bruta, password spraying e medidas de proteção.
 
-A documentação foi elaborada como planejamento. Até o momento, os testes práticos não foram executados, pois o ambiente virtualizado ainda não foi configurado. Dessa forma, não são apresentados resultados ou evidências que não tenham sido efetivamente obtidos.
+A documentação foi elaborada como planejamento. Até o momento, os testes práticos não foram executados, pois estou sem um computador no momento. Dessa forma, não são apresentados resultados ou evidências que não tenham sido efetivamente obtidos.
 
 ## 2 Objetivos
 
@@ -163,16 +163,11 @@ O desenvolvimento deste projeto permitiu organizar o estudo dos riscos associado
 
 A documentação também reúne medidas que podem contribuir para reduzir os riscos de acesso não autorizado, como autenticação multifator, limitação de tentativas, monitoramento e uso de senhas exclusivas.
 
-A etapa prática permanece pendente e deverá ser realizada em ambiente virtual isolado. Após sua execução, será possível complementar o trabalho com registros, resultados e evidências obtidos durante os testes.
+A etapa prática permanece pendente, pois estou sem um computador no momento. Após a execução, será possível complementar o trabalho com registros, resultados e evidências obtidos durante os testes.
 
 ## Referências
 
-DIGININJA. **Damn Vulnerable Web Application (DVWA)**. GitHub. Disponível em: https://github.com/digininja/DVWA. Acesso em: [preencher].
-
-KALI LINUX. **Documentação do Kali Linux**. Disponível em: https://www.kali.org/docs/. Acesso em: [preencher].
-
-JMK-FOOFUS. **Medusa**. GitHub. Disponível em: https://github.com/jmk-foofus/medusa. Acesso em: [preencher].
-
-OWASP. **Authentication Cheat Sheet**. Disponível em: https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html. Acesso em: [preencher].
-
-RAPID7. **Metasploitable 2**. Disponível em: https://docs.rapid7.com/metasploit/metasploitable-2/. Acesso em: [preencher].
+- Video aulas DIO SANTANDER - Cibersegurança do zero a prática
+- KALI LINUX. Documentação do Kali Linux.
+- OWASP. Authentication Cheat Sheet.
+- RAPID7. Metasploitable 2.
