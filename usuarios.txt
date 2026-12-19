@@ -1,0 +1,4 @@
+aluno
+usuario1
+teste
+convidado
