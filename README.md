@@ -4,7 +4,7 @@
 **Instituição:** DIO  
 **Data:** [preencher]
 
-Introdução
+# Introdução
 
 A segurança dos mecanismos de autenticação é um aspecto importante da proteção de sistemas e serviços digitais. Senhas fracas, reutilizadas ou previsíveis podem facilitar tentativas indevidas de acesso, especialmente quando os serviços não adotam controles adequados para limitar e monitorar falhas de autenticação.
 
